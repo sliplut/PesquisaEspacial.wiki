@@ -1,4 +1,4 @@
-Geralmente as luas são resultado do uma colisão do planeta com outro objeto celestial.
+Geralmente as luas são resultado de uma colisão do planeta com outro objeto celestial.
 
 Fobos
 
